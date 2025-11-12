@@ -1,3 +1,11 @@
 html {
     background-color: lavender;
 }
+
+#para1 {
+    display: none;
+}
+
+#para2 {
+    visibility: hidden;
+}
